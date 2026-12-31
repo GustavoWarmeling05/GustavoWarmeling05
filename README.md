@@ -1,40 +1,177 @@
-<h2 align="left">Oiii 👋! Meu nome é Gustavo e eu desenvolvo codigos para facilitar a vida!.</h2>
+<div align="center">
 
-###
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080d20,50:263763,100:514e9d&height=230&section=header&text=Gustavo%20Warmeling&fontSize=42&fontColor=f3f5ff&animation=fadeIn&fontAlignY=38&desc=MODELAGEM%203D%20%7C%20LOW%20POLY%20%7C%20BLENDER&descAlignY=60&descSize=16" width="100%" alt="Banner espacial de Gustavo Warmeling" />
+
+### 🌌 Modelador 3D com IA · Explorando novos mundos
+
+Transformo ideias em objetos e mundos tridimensionais.  
+Curioso por formas, materiais, Blender e criações low poly.
+
+[![YouTube](https://img.shields.io/badge/YouTube-FF4655?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCTveQO9VQfYHNtGUXtjDvxw)
+[![Instagram](https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ogussstavo/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-5267A8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-martins-warmeling-85bb08221/)
+
+</div>
+
+---
+
+## 🪐 Sobre mim
+
+Oi! Eu sou **Gustavo Martins Warmeling**. Gosto de aprender criando: de projetos de programação a modelos tridimensionais, estou sempre explorando ideias novas.
+
+- 🧊 **Foco 3D:** modelagem low poly, Blender e criação com IA
+- 💻 **Tecnologias:** HTML, CSS, JavaScript e MySQL
+- 🚀 **Objetivo:** transformar conceitos em experiências visuais e projetos funcionais
+
+## 🛠️ Tecnologias
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?hide_title=false&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=true&theme=dracula&locale=pt-br&hide_border=false&username=GustavoWarmeling05" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?locale=pt-br&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&username=GustavoWarmeling05" height="150" alt="languages graph"  />
+
+![HTML5](https://img.shields.io/badge/HTML5-18213f?style=for-the-badge&logo=html5&logoColor=ff987b)
+![CSS3](https://img.shields.io/badge/CSS3-18213f?style=for-the-badge&logo=css3&logoColor=a9b7ff)
+![JavaScript](https://img.shields.io/badge/JavaScript-18213f?style=for-the-badge&logo=javascript&logoColor=f0db4f)
+![MySQL](https://img.shields.io/badge/MySQL-18213f?style=for-the-badge&logo=mysql&logoColor=7ec8e3)
+![Blender](https://img.shields.io/badge/Blender-18213f?style=for-the-badge&logo=blender&logoColor=ff987b)
+
 </div>
 
-###
+## 🚀 Projetos
 
-<img align="right" height="150" src="https://pa1.narvii.com/6376/d25ea69aa562ad78c50a74fa19a58841433bbc63_hq.gif"  />
+Meus projetos continuam nos repositórios do perfil. Confira os repositórios fixados logo abaixo e explore os outros no GitHub.
 
-###
+## 📊 Minha jornada no GitHub
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" width="42" alt="html5 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" width="42" alt="css3 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" width="42" alt="javascript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" width="42" alt="mysql logo"  />
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=GustavoWarmeling05&show_icons=true&hide_border=true&include_all_commits=true&theme=tokyonight&locale=pt-br" alt="Estatísticas do GitHub de Gustavo" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GustavoWarmeling05&layout=compact&hide_border=true&theme=tokyonight&locale=pt-br" alt="Linguagens mais usadas por Gustavo" />
+
 </div>
 
-###
+---
 
-<div align="left">
-  <a href="https://www.youtube.com/channel/UCTveQO9VQfYHNtGUXtjDvxw" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  </a>
-  <a href="https://www.instagram.com/ogussstavo/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitch logo"  />
-  <a href="https://www.linkedin.com/in/gustavo-martins-warmeling-85bb08221/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
+<div align="center">
+
+### ✨ Obrigado por visitar meu universo!
+
+*Sempre aprendendo, criando e explorando.* 🪐
+
+</div>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080d20,50:263763,100:514e9d&height=230&section=header&text=Gustavo%20Warmeling&fontSize=42&fontColor=f3f5ff&animation=fadeIn&fontAlignY=38&desc=MODELAGEM%203D%20%7C%20LOW%20POLY%20%7C%20BLENDER&descAlignY=60&descSize=16" width="100%" alt="Banner espacial de Gustavo Warmeling" />
+
+### 🌌 Modelador 3D com IA · Explorando novos mundos
+
+Transformo ideias em objetos e mundos tridimensionais.  
+Curioso por formas, materiais, Blender e criações low poly.
+
+[![YouTube](https://img.shields.io/badge/YouTube-FF4655?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCTveQO9VQfYHNtGUXtjDvxw)
+[![Instagram](https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ogussstavo/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-5267A8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-martins-warmeling-85bb08221/)
+
 </div>
 
-###
+---
 
-<br clear="both">
+## 🪐 Sobre mim
+
+Oi! Eu sou **Gustavo Martins Warmeling**. Gosto de aprender criando: de projetos de programação a modelos tridimensionais, estou sempre explorando ideias novas.
+
+- 🧊 **Foco 3D:** modelagem low poly, Blender e criação com IA
+- 💻 **Tecnologias:** HTML, CSS, JavaScript e MySQL
+- 🚀 **Objetivo:** transformar conceitos em experiências visuais e projetos funcionais
+
+## 🛠️ Tecnologias
+
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-18213f?style=for-the-badge&logo=html5&logoColor=ff987b)
+![CSS3](https://img.shields.io/badge/CSS3-18213f?style=for-the-badge&logo=css3&logoColor=a9b7ff)
+![JavaScript](https://img.shields.io/badge/JavaScript-18213f?style=for-the-badge&logo=javascript&logoColor=f0db4f)
+![MySQL](https://img.shields.io/badge/MySQL-18213f?style=for-the-badge&logo=mysql&logoColor=7ec8e3)
+![Blender](https://img.shields.io/badge/Blender-18213f?style=for-the-badge&logo=blender&logoColor=ff987b)
+
+</div>
+
+## 🚀 Projetos
+
+Meus projetos continuam nos repositórios do perfil. Confira os repositórios fixados logo abaixo e explore os outros no GitHub.
+
+## 📊 Minha jornada no GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=GustavoWarmeling05&show_icons=true&hide_border=true&include_all_commits=true&theme=tokyonight&locale=pt-br" alt="Estatísticas do GitHub de Gustavo" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GustavoWarmeling05&layout=compact&hide_border=true&theme=tokyonight&locale=pt-br" alt="Linguagens mais usadas por Gustavo" />
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Obrigado por visitar meu universo!
+
+*Sempre aprendendo, criando e explorando.* 🪐
+
+</div>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080d20,50:263763,100:514e9d&height=230&section=header&text=Gustavo%20Warmeling&fontSize=42&fontColor=f3f5ff&animation=fadeIn&fontAlignY=38&desc=MODELAGEM%203D%20%7C%20LOW%20POLY%20%7C%20BLENDER&descAlignY=60&descSize=16" width="100%" alt="Banner espacial de Gustavo Warmeling" />
+
+### 🌌 Modelador 3D com IA · Explorando novos mundos
+
+Transformo ideias em objetos e mundos tridimensionais.  
+Curioso por formas, materiais, Blender e criações low poly.
+
+[![YouTube](https://img.shields.io/badge/YouTube-FF4655?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCTveQO9VQfYHNtGUXtjDvxw)
+[![Instagram](https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ogussstavo/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-5267A8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-martins-warmeling-85bb08221/)
+
+</div>
+
+---
+
+## 🪐 Sobre mim
+
+Oi! Eu sou **Gustavo Martins Warmeling**. Gosto de aprender criando: de projetos de programação a modelos tridimensionais, estou sempre explorando ideias novas.
+
+- 🧊 **Foco 3D:** modelagem low poly, Blender e criação com IA
+- 💻 **Tecnologias:** HTML, CSS, JavaScript e MySQL
+- 🚀 **Objetivo:** transformar conceitos em experiências visuais e projetos funcionais
+
+## 🛠️ Tecnologias
+
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-18213f?style=for-the-badge&logo=html5&logoColor=ff987b)
+![CSS3](https://img.shields.io/badge/CSS3-18213f?style=for-the-badge&logo=css3&logoColor=a9b7ff)
+![JavaScript](https://img.shields.io/badge/JavaScript-18213f?style=for-the-badge&logo=javascript&logoColor=f0db4f)
+![MySQL](https://img.shields.io/badge/MySQL-18213f?style=for-the-badge&logo=mysql&logoColor=7ec8e3)
+![Blender](https://img.shields.io/badge/Blender-18213f?style=for-the-badge&logo=blender&logoColor=ff987b)
+
+</div>
+
+## 🚀 Projetos
+
+Meus projetos continuam nos repositórios do perfil. Confira os repositórios fixados logo abaixo e explore os outros no GitHub.
+
+## 📊 Minha jornada no GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=GustavoWarmeling05&show_icons=true&hide_border=true&include_all_commits=true&theme=tokyonight&locale=pt-br" alt="Estatísticas do GitHub de Gustavo" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GustavoWarmeling05&layout=compact&hide_border=true&theme=tokyonight&locale=pt-br" alt="Linguagens mais usadas por Gustavo" />
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Obrigado por visitar meu universo!
+
+*Sempre aprendendo, criando e explorando.* 🪐
+
+</div>
