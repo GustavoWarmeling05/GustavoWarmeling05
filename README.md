@@ -48,10 +48,3 @@ Meus projetos continuam nos repositórios do perfil. Confira os repositórios fi
 *Sempre aprendendo, criando e explorando.* 🪐
 
 </div>
-<div align="center">
-
-### ✨ Obrigado por visitar meu universo!
-
-*Sempre aprendendo, criando e explorando.* 🪐
-
-</div>
