@@ -39,15 +39,6 @@ Oi! Eu sou **Gustavo Martins Warmeling**. Gosto de aprender criando: de projetos
 
 Meus projetos continuam nos repositórios do perfil. Confira os repositórios fixados logo abaixo e explore os outros no GitHub.
 
-## 📊 Minha jornada no GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=GustavoWarmeling05&show_icons=true&hide_border=true&include_all_commits=true&theme=tokyonight&locale=pt-br" alt="Estatísticas do GitHub de Gustavo" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GustavoWarmeling05&layout=compact&hide_border=true&theme=tokyonight&locale=pt-br" alt="Linguagens mais usadas por Gustavo" />
-
-</div>
-
 ---
 
 <div align="center">
